@@ -3,3 +3,4 @@
 * bookstore link should not be under Find It (WC)
 * move away from FontAwesome 5 due to limits on page views (ME)
 * switch calendar widget to LibCal (ME)
+* add LibChat (ME)
