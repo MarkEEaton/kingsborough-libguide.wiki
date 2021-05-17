@@ -4,3 +4,4 @@
 * move away from FontAwesome 5 due to limits on page views (ME)
 * switch calendar widget to LibCal (ME)
 * add LibChat (ME)
+* update headers/footers on all LibGuides to match new homepage (ME)
