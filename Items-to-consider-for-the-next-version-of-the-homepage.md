@@ -7,8 +7,8 @@ To Do:
 * switch calendar widget to LibCal (ME)
 * add LibChat (ME)
 * update headers/footers on all LibGuides to match new homepage (ME)
-* replace library picture (Cheryl Todmann)
 * replace old lighthouse logos with the new one (Cheryl Todmann)
 
 Done:
 * add social media icons (Cheryl Todmann)
+* replace library picture (Cheryl Todmann)
