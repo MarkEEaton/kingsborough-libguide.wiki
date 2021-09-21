@@ -1,4 +1,5 @@
 **To Do:**
+* suggestions to improve OneSearch interface (JF)
 * light blue background (JD)
 * remove logo at the top right (WC)
 * bookstore link should not be under Find It (WC)
